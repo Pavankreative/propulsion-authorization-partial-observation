@@ -80,7 +80,7 @@ The overview README, data dictionary, reproducibility report, citation metadata,
 | `DATA_DICTIONARY.md` | Field-level definitions and units for the principal CSV datasets |
 | `REPRODUCIBILITY.md` | Recorded environment, checksum, test, and reproduction information |
 | `CITATION.cff` | Citation metadata for the archive |
-| `ZENODO_METADATA.json` | Proposed Zenodo record metadata; no DOI has yet been assigned |
+
 | `SHA256SUMS` | SHA-256 digests for files in the computational archive |
 | `reproduce.py` | Top-level reproduction entry point |
 | `requirements.txt` | Pinned Python dependencies |
@@ -127,6 +127,10 @@ Individual modules also expose their own `run.py`, `generate.py`, or test entry 
 6. **No independent replication.** The historical observations are shared with a related RAIDER SAI hardware-implementation research manuscript and must not be presented as a second independent physical campaign.
 7. **No new physical results.** All outputs in this repository are calculated, simulated, or generated from supplied transcriptions and assumptions. They are not new measurements.
 
+## Download the complete research materials
+
+The complete computational package is committed in this repository as [`Propulsion_Authorization_GitHub_Repository_v3.0.0.zip`](Propulsion_Authorization_GitHub_Repository_v3.0.0.zip). Download that ZIP and extract it to a writable directory to access all 88 files, including the executable Python models, tests, transcribed inputs, generated CSV outputs, figures, source scripts, and checksum manifest. The research subdirectories are packaged inside this ZIP rather than expanded into the repository root.
+
 ## Data provenance and reuse
 
 The `evidence/inputs/` values are historical transcriptions or aggregate entries. The `wheel/`, `control/`, `theory/`, and `terminal_bound/` datasets are generated from the disclosed model code, parameters, and assumptions. A subset of comparison fixtures preserves audit results derived from earlier document tables; recreating those document-forensic comparisons requires the private source documents and is not part of the public reproduction workflow.
@@ -135,7 +139,7 @@ No explicit open-source or data-reuse licence has been selected for this reposit
 
 ## Citation
 
-Please cite the work using the title and author metadata in `CITATION.cff`. A version-specific DOI has not yet been assigned. Once the GitHub release is archived by Zenodo, update the citation metadata and manuscript Data Availability Statement with the registered DOI. Do not cite a placeholder DOI.
+Please cite this GitHub-hosted computational package using the title, author, and version in `CITATION.cff`. No DOI is used for this GitHub-only release. For version-specific reproducibility, cite the repository URL together with the commit SHA or the exact downloadable archive filename.
 
 **Repository:** https://github.com/Pavankreative/propulsion-authorization-partial-observation
 
