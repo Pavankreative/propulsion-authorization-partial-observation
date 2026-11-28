@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this computational archive, cite it using the metadata in this file and add the final repository DOI after deposit."
+type: dataset
+title: "Computational archive for justified propulsion activation under partial observation in electric vehicle retrofits"
+version: 3.0.0
+date-released: 2026-11-28
+authors:
+  - family-names: Karsinapu
+    given-names: "Pavan Kumar"
