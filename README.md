@@ -64,6 +64,10 @@ The underlying historical materials have important limits:
 
 The voltage, speed, timing, and endurance records belong to the same earlier RAIDER SAI prototype campaign. The data are transcriptions or aggregates, not independently authenticated original laboratory records. They are not an independent replication of the related hardware-implementation study.
 
+## Download the complete computational archive
+
+The complete versioned computational package is distributed at [`archive/Computational_Archive_v3.0.0.zip`](archive/Computational_Archive_v3.0.0.zip). It contains the executable Python models, tests, transcribed input datasets, generated CSV outputs, figures, data dictionary, reproduction entry point, pinned dependencies, citation metadata, Zenodo metadata draft, and SHA-256 checksum manifest. Extract the ZIP to a writable directory before following the reproduction instructions below. The archive is provided as a single downloadable package to preserve its exact directory structure and checksum manifest.
+
 ## Repository layout
 
 | Path | Contents |
