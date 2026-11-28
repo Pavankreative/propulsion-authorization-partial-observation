@@ -1,9 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this computational archive, cite it using the metadata in this file and add the final repository DOI after deposit."
+message: "If you use this computational package, cite the repository and the version of the archive used."
 type: dataset
 title: "Computational archive for justified propulsion activation under partial observation in electric vehicle retrofits"
 version: 3.0.0
 date-released: 2026-11-28
+repository-code: "https://github.com/Pavankreative/propulsion-authorization-partial-observation"
+url: "https://github.com/Pavankreative/propulsion-authorization-partial-observation/blob/main/Propulsion_Authorization_GitHub_Repository_v3.0.0.zip"
 authors:
   - family-names: Karsinapu
     given-names: "Pavan Kumar"
