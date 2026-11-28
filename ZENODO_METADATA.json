@@ -1,0 +1,22 @@
+{
+  "upload_type": "dataset",
+  "title": "Computational archive for justified propulsion activation under partial observation in electric vehicle retrofits",
+  "creators": [
+    {
+      "name": "Karsinapu, Pavan Kumar"
+    }
+  ],
+  "description": "Executable reference models, mathematical and computational analyses, transcribed historical observations, generated tables and figures supporting the study 'Justified propulsion activation under partial observation in electric vehicle retrofits'. The package includes exhaustive Boolean reference-controller enumeration, a bounded temporal adapter, physical-history witness searches, wheel-pulse observability calculations, terminal-speed bounds, voltage uncertainty analyses, historical timing and sensor comparison transcriptions, test suites and reproduction instructions. The physical test records are retained only as transcriptions or aggregates; original firmware, cycle-level switching traces and original instrument records are unavailable. All tyre geometry and acceleration cases in the wheel study are explicitly nominal or illustrative; no installed loaded rolling circumference or physical acceleration cap is asserted.",
+  "publication_date": "2026-11-28",
+  "version": "3.0.0",
+  "access_right": "open",
+  "keywords": [
+    "systems engineering",
+    "partial observation",
+    "formal verification",
+    "electric vehicle retrofit",
+    "wheel-motion observability",
+    "finite-state controller",
+    "reproducible computational research"
+  ]
+}
