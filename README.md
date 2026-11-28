@@ -66,7 +66,7 @@ The voltage, speed, timing, and endurance records belong to the same earlier RAI
 
 ## Repository publication status
 
-The overview README, data dictionary, reproducibility report, citation metadata, Zenodo metadata draft, and pinned dependency list are committed in this repository. The complete executable computational archive (models, tests, transcribed inputs, generated outputs, and figures) has been prepared as a separate ZIP package but is **not yet uploaded to this GitHub repository**. Therefore, the module descriptions and reproduction commands below document the prepared archive; they are not evidence that those directories are already present in the current GitHub tree. Treat this repository as an incomplete code/data release until the archive or its extracted contents are added.
+The complete executable computational archive is now committed in this repository as `Propulsion_Authorization_GitHub_Repository_v3.0.0.zip`. The archive contains the controller, theory, wheel, terminal-bound, and evidence modules, with their scripts, transcribed inputs, generated outputs, figures, and tests. These modules are packaged inside the ZIP rather than expanded into separate folders at the repository root. Download and extract the archive before running the reproduction commands below.
 
 ## Repository layout
 
@@ -139,7 +139,7 @@ No explicit open-source or data-reuse licence has been selected for this reposit
 
 ## Citation
 
-Please cite this GitHub-hosted computational package using the title, author, and version in `CITATION.cff`. No DOI is used for this GitHub-only release. For version-specific reproducibility, cite the repository URL together with the commit SHA or the exact downloadable archive filename.
+Please cite this GitHub-hosted computational package using the title, author, and version in `CITATION.cff`. For version-specific reproducibility, cite the repository URL together with the exact downloadable archive filename and the commit that added it.
 
 **Repository:** https://github.com/Pavankreative/propulsion-authorization-partial-observation
 
